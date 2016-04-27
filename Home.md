@@ -1,4 +1,4 @@
-##The way To Use OpenCV do black-line tracking.
+##The way To do black-line tracking.
 
 1.check out the files.
 zhouhua@vbox:~/work/test/hicat/libhicat/app$ ls
