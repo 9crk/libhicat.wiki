@@ -32,7 +32,7 @@ int main(int argc,char* argv[])
 		result[i] = 0;
 	}
 	for(i=0;i<10;i++){
-		for(y=vStart;y<(vStart+10);y++){
+		for(y=635;y<(635+10);y++){
 			for(x=i*72;x<(i+1)*72;i++){
 				result[i]+=data[y*1024+x];
 			}
