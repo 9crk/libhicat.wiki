@@ -14,10 +14,10 @@ arm-hisiv100nptl-linux-g++ lineTrack.cpp ../lib/libhisiv.a -I../include -lpthrea
 4.compile
 ./build.sh
 
-#include<stdio.h>
-#include<stdlib.h>
-#include<unistd.h>
-#include"libhisiv.h"
+    #include<stdio.h>
+    #include<stdlib.h>
+    #include<unistd.h>
+    #include"libhisiv.h"
 int main(int argc,char* argv[])
 {
 
