@@ -18,8 +18,8 @@ arm-hisiv100nptl-linux-g++ lineTrack.cpp ../lib/libhisiv.a -I../include -lpthrea
     #include<stdlib.h>
     #include<unistd.h>
     #include"libhisiv.h"
-int main(int argc,char* argv[])
-{
+    int main(int argc,char* argv[])
+    {
 
 	char data[1280*720];
 	int len;
@@ -43,6 +43,6 @@ int main(int argc,char* argv[])
 		result[i] = 0;
 		printf("result = %d\n",result[i]);
 	}
-}
+    }
 
 then it works.
